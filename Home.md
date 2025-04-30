@@ -5,3 +5,7 @@ aquí podrás encontrar todas las secciones para poder implementar tu proycto  d
 ## índice de navegación 
 
 [Explicación del proyecto](proyecto.md)
+
+[Proyecto](./Proyecto)
+
+[Documentación](./Documentación)
